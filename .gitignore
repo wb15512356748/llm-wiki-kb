@@ -1,0 +1,16 @@
+# 安装测试产物
+/_test-install/
+/_tmp/
+*.log
+
+# 项目锁与交接状态（本地运行态，不进公开仓库）
+_状态.lock
+_状态.md
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+desktop.ini

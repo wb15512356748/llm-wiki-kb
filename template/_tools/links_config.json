@@ -1,0 +1,5 @@
+{
+  "_说明": "客户端链接状态的显式声明。检测器只读 disabled 数组，不猜。",
+  "_disabled": "完全停用的客户端 id（workbuddy / trae），界面灰显且不计入总数",
+  "disabled": []
+}

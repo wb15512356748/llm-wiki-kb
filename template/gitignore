@@ -1,0 +1,36 @@
+# Python 字节码：跑 py_compile / import 就会生成，不进版本库
+__pycache__/
+*.pyc
+
+# 客户端内部记忆目录，不属于知识库内容
+.workbuddy/
+
+# 调试快照 / 体检缓存 / 抢锁流水 / 周盘点：每次运行都会重写
+_tools/_links_status.json
+_tools/_lint_result.json
+_tools/_claim_history.jsonl
+_tools/_weekly_inventory.md
+
+# 项目锁：一次开工一个，不进版本库
+_状态.lock
+
+# 下线归档区：替代“删除”的落点，不进版本库
+_archived/
+
+# 改前备份区与原始素材区：同一份内容不存两遍
+_backup/
+_source/
+
+# 原始资料区：PPT / PDF / 截图这类二进制原件，没有 diff 价值
+# 用 raw/* 而不是 raw/：后者会让 git 不进这个目录，! 白名单就失效了
+raw/*
+!raw/README.md
+
+# 产出区：项目各自有自己的 .git，主库不代管
+产出/
+
+# 一次性任务区：与 产出/ 平级
+杂活/
+
+# 浏览器验证副产品
+.playwright-mcp/

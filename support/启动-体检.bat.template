@@ -1,0 +1,13 @@
+@echo off
+chcp 65001 >nul
+title KB Health Check
+echo ============================================
+echo   LLM 知识库 - 刷新工作台 + 体检
+echo ============================================
+echo.
+"<PYTHON>" "<KB_ROOT>\_tools\kb.py" all %*
+set RC=%ERRORLEVEL%
+echo.
+if "%RC%"=="0" (echo ---- 通过 ----) else (echo ---- 未通过，退出码 %RC% ----)
+if not "%KB_NO_PAUSE%"=="1" pause
+exit /b %RC%

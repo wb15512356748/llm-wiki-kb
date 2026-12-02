@@ -1,0 +1,8 @@
+# 知识库核心链路只用 Python 标准库，无需第三方依赖。
+# kb.py / check_kb.py / check_links.py / kb_core.py / kb_status.py
+# / build_cyber.py / _cyber_data.py 都不需要 pip install。
+#
+# 可选：只有制作图标、创建快捷方式这类附加脚本才需要 pillow / pywin32。
+# 需要时再装，不装也不影响 kb.py all。
+# pillow>=9.0,<12
+# pywin32>=306,<400
