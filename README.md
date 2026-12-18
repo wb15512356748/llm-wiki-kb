@@ -6,6 +6,10 @@
 
 > 设计依据：Andrej Karpathy 的 [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) 模式——让 LLM 帮你把散落的对话、资料和判断沉淀成可检索、可维护的本地知识库。
 
+![赛博工作台预览](docs/workbench-preview.png)
+
+> 安装后跑一次 `kb.py all` 生成的工作台（截图取自模板默认内容：22 页，LINT OK，双客户端 LINK 2/2）。
+
 ## 它解决什么问题
 
 - 和 AI 聊完就忘，三个月后找不到当时的结论
